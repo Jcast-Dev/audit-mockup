@@ -406,7 +406,23 @@ export default function App() {
   };
 
   return (
-    <div style={{width:"100%",maxWidth:420,margin:"0 auto",height:"100vh",display:"flex",flexDirection:"column",background:C.bg,fontFamily:"'Segoe UI',system-ui,sans-serif",color:C.tx,overflow:"hidden",borderLeft:`1px solid ${C.bd}`,borderRight:`1px solid ${C.bd}`}}>
+    <div style={{
+      width: "100%",
+      maxWidth: 834, // iPad landscape width
+      minWidth: 600, // iPad portrait min width
+      margin: "0 auto",
+      height: "100vh",
+      display: "flex",
+      flexDirection: "column",
+      background: C.bg,
+      fontFamily: "'Segoe UI',system-ui,sans-serif",
+      color: C.tx,
+      overflow: "hidden",
+      borderLeft: `1px solid ${C.bd}`,
+      borderRight: `1px solid ${C.bd}`,
+      boxShadow: "0 0 32px #bbb8"
+    }}>
+
 
       {/* Role switcher - simulates testing different roles */}
       <div style={{display:"flex",background:"#1b1b1b",flexShrink:0}}>
